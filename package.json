@@ -20,6 +20,6 @@
   },
   "dependencies": {
     "stripe": "^7.5.2",
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   }
 }
