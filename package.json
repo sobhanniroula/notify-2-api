@@ -14,8 +14,8 @@
   },
   "devDependencies": {
     "aws-sdk": "^2.494.0",
-    "jest": "^24.8.0",
-    "serverless-bundle": "^1.2.2",
+    "jest": "^30.4.2",
+    "serverless-bundle": "^6.3.1",
     "serverless-offline": "^5.3.3"
   },
   "dependencies": {
